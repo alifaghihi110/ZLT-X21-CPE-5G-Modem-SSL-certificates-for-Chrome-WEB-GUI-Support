@@ -96,7 +96,7 @@ chmod +x /tmp/renew_zlt_ssl.sh
 
 1.Run the Script on the ZLT X21
 
-Check detected IP & server.Run /tmp/renew_zlt_ssl.sh (or /tmp/renew_zlt_ssl.sh 192.168.0.1 if your ZLT X21 login IP is different).Verification: The output prints Signature Algorithm: 
+Check detected IP & server.Run /tmp/renew_zlt_ssl.sh (or /tmp/renew_zlt_ssl.sh 192.168.0.1 if ZLT X21 login IP is different).Verification: The output prints Signature Algorithm: 
 sha256WithRSAEncryption, your IP under IP Address:, and the -----BEGIN CERTIFICATE----- block.
 
 2.Trust server.crt in Chrome and Restart
