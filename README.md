@@ -26,7 +26,7 @@ fi
 if [ -z "$IP" ]; then
   IP=$(ifconfig 2>/dev/null | awk '/inet addr:/ && $2 !~ /127\.0\.0\.1/ {sub(/addr:/,"",$2); print $2; exit}')
 fi
-[ -z "$IP" ] && IP="192.168.7.1"
+[ -z "$IP" ] && IP="192.168.1.1"
 
 echo "[*] Target IP / SAN: $IP"
 
